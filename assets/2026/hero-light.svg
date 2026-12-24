@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450" fill="none" role="img" aria-labelledby="title desc"><title id="title">Abass Ibrahim — Full-stack &amp; AI product engineer</title><desc id="desc">Co-founder at TrustCode in Lagos, Nigeria. A layered architecture illustration connects product experience, APIs and intelligence, and data and infrastructure.</desc><style>text{font-family:'Segoe UI',Helvetica,sans-serif} .label{font-size:14px;letter-spacing:2px;font-weight:600} .layer{animation:arrive 1.3s cubic-bezier(.22,1,.36,1) both}.middle{animation-delay:.18s}.top{animation-delay:.36s}.signal{animation:trace 4.8s cubic-bezier(.22,1,.36,1) both}.reveal{animation:arrive 1.1s cubic-bezier(.22,1,.36,1) both}@keyframes arrive{from{opacity:0}to{opacity:1}}@keyframes trace{0%,18%{stroke-dashoffset:650;opacity:0}28%{opacity:1}85%,100%{stroke-dashoffset:0;opacity:1}} @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,.signal{opacity:1!important;stroke-dashoffset:0!important}}</style><rect x="1" y="1" width="1198" height="448" rx="18" fill="#F5F2EC" stroke="#B9B6AE"/>
+    <path d="M42 46h20m-10-10v20M1138 404h20m-10-10v20" stroke="#89532D"/>
+    <text x="82" y="51" class="label" fill="#596166">ENGINEERING / DESIGN / INTELLIGENCE</text>
+    <path d="M42 80h1116" stroke="#B9B6AE"/>
+    <g class="reveal"><text x="48" y="169" fill="#20272B" font-size="62" font-weight="650" letter-spacing="-2.7">Abass Ibrahim.</text>
+    <text x="50" y="225" fill="#89532D" font-size="30" font-weight="500">Full-stack &amp; AI product engineer</text>
+    <text x="50" y="280" fill="#596166" font-size="22">Thoughtful interfaces.</text><text x="50" y="313" fill="#596166" font-size="22">Useful intelligence. Dependable systems.</text>
+    <text x="50" y="403" fill="#596166" font-size="14" letter-spacing="1.4">LAGOS, NIGERIA · CO-FOUNDER AT TRUSTCODE</text></g>
+    <path d="M664 104v271" stroke="#B9B6AE"/>
+    <g transform="translate(810 190) scale(0.85)">
+    <path d="M-92 168 133 270 352 168" stroke="#B9B6AE" stroke-dasharray="3 7"/>
+    <path d="M133 92v188" stroke="#B9B6AE" stroke-dasharray="3 7"/>
+    <g class="layer base"><path d="M-95 128 130 42 355 128 130 218Z" fill="#E9E5DD" stroke="#B9B6AE"/><path d="M-95 128v13l225 90 225-90v-13" fill="#DED9CF" stroke="#B9B6AE"/><path d="m-62 129 192 76 192-76" stroke="#AC744A"/><text x="130" y="184" fill="#596166" font-size="16" text-anchor="middle">DATA &amp; INFRA</text></g>
+    <g class="layer middle" transform="translate(0 -64)"><path d="M-95 128 130 42 355 128 130 218Z" fill="#E9E5DD" stroke="#B9B6AE"/><path d="M-95 128v13l225 90 225-90v-13" fill="#DED9CF" stroke="#B9B6AE"/><path d="m-62 129 192 76 192-76" stroke="#AC744A"/><text x="130" y="184" fill="#596166" font-size="17" text-anchor="middle">APIs &amp; AI</text></g>
+    <g class="layer top" transform="translate(0 -128)"><path d="M-95 128 130 42 355 128 130 218Z" fill="#E9E5DD" stroke="#89532D"/><path d="M-95 128v13l225 90 225-90v-13" fill="#DED9CF" stroke="#89532D"/><path d="m-62 129 192 76 192-76" stroke="#89532D"/><text x="130" y="145" fill="#20272B" font-size="20" text-anchor="middle">PRODUCT EXPERIENCE</text><circle cx="130" cy="99" r="6" fill="#89532D"/></g>
+    <path class="signal" d="M-95 0 130-86 355 0v141l-225 90" stroke="#89532D" stroke-width="2" stroke-dasharray="650"/>
+  </g></svg>
